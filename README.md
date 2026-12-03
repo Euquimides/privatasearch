@@ -1,3 +1,5 @@
+> [!WARNING]
+> **Repositorio archivado:** Este proyecto ya no recibe actualizaciones ni soporte técnico.
 
 <p align="center">
 	<img src="public/privatasearch_logo.png" alt="PrivataSearch Logo" width="120" />
